@@ -8,13 +8,20 @@
 
 Exec Head, E-Cell NIT Silchar · Marketing & PR Head, ML Club NIT Silchar
 
-Guwahati, Assam · Class of 2028 · CGPA 8.27
+![NIT Silchar EE 2028](https://img.shields.io/badge/NIT_Silchar-EE_2028-0A0A0A?style=flat-square&labelColor=C1271B)
+![NEC 2026 Winner](https://img.shields.io/badge/NEC_2026-Winner-C1271B?style=flat-square&labelColor=0A0A0A)
+![CGPA 8.27](https://img.shields.io/badge/CGPA-8.27-0A0A0A?style=flat-square&labelColor=C1271B)
+![Guwahati Assam](https://img.shields.io/badge/Guwahati-Assam-0A0A0A?style=flat-square&labelColor=C1271B)
+
+![E-Cell Exec Head](https://img.shields.io/badge/E--Cell-Exec_Head-C1271B?style=flat-square&labelColor=0A0A0A)
+![ML Club Marketing and PR Head](https://img.shields.io/badge/ML_Club-Marketing_%26_PR_Head-C1271B?style=flat-square&labelColor=0A0A0A)
 
 I build software products, lead student teams, and study the fundamentals under both: data structures and algorithms, core computer science, backend systems, and applied machine learning.
 
 [Portfolio](https://ronakagarwal.dev) · [LinkedIn](https://www.linkedin.com/in/ronakagarwal18/) · [Codeforces](https://codeforces.com/profile/ronak2agarwal2) · [Email](mailto:ronak.agarwal.work@gmail.com)
 
-<sub>"The only thing humans are equal in is death." Johan Liebert, <i>Monster</i></sub>
+> "The only thing humans are equal in is death."
+> Johan Liebert, <i>Monster</i>
 
 </td>
 <td valign="top" width="280" align="center">
@@ -27,7 +34,7 @@ I build software products, lead student teams, and study the fundamentals under 
 </tr>
 </table>
 
----
+![divider](https://img.shields.io/badge/%20-C1271B?style=flat-square)
 
 ## About
 
@@ -64,7 +71,7 @@ Open to summer 2027 internships and collaborations.
 </tr>
 </table>
 
----
+![divider](https://img.shields.io/badge/%20-C1271B?style=flat-square)
 
 ## Projects
 
@@ -72,36 +79,36 @@ My portfolio, with live demos and background on each project, is at **[ronakagar
 
 | Project | What it is | Live | Code |
 | --- | --- | --- | --- |
-| **ROast** | Debate and roast league platform | [roast.ronakagarwal.dev](https://roast.ronakagarwal.dev) | [GitHub](https://github.com/RonakAgarwal18/ROast) |
-| **ROSense** | Hinglish support-message triage with an ML classifier and risk engine | [rosense.ronakagarwal.dev](https://rosense.ronakagarwal.dev) | [GitHub](https://github.com/RonakAgarwal18/rosense) |
-| **ROScan** | Multimodal agent that verifies phone insurance claims from photos | [roscan.ronakagarwal.dev](https://roscan.ronakagarwal.dev) | [GitHub](https://github.com/RonakAgarwal18/ROSCAN-Multimodal-Diagnostic-Agent) |
-| **ROamly** | Full-stack AI trip planner with maps, budgets, and itinerary chat | [roamly.ronakagarwal.dev](https://roamly.ronakagarwal.dev) | [GitHub](https://github.com/RonakAgarwal18/ROamly) |
+| **ROast** | AI paper-trading league that scores AI stock picks against real market outcomes | [![Live](https://img.shields.io/badge/LIVE-C1271B?style=flat-square&labelColor=0A0A0A)](https://roast.ronakagarwal.dev) | [GitHub](https://github.com/RonakAgarwal18/ROast) |
+| **ROSense** | Hinglish support-message triage with an ML classifier and risk engine | [![Live](https://img.shields.io/badge/LIVE-C1271B?style=flat-square&labelColor=0A0A0A)](https://rosense.ronakagarwal.dev) | [GitHub](https://github.com/RonakAgarwal18/rosense) |
+| **ROScan** | Multimodal agent that verifies phone insurance claims from photos | [![Live](https://img.shields.io/badge/LIVE-C1271B?style=flat-square&labelColor=0A0A0A)](https://roscan.ronakagarwal.dev) | [GitHub](https://github.com/RonakAgarwal18/ROSCAN-Multimodal-Diagnostic-Agent) |
+| **ROamly** | Full-stack AI trip planner with maps, budgets, and itinerary chat | [![Live](https://img.shields.io/badge/LIVE-C1271B?style=flat-square&labelColor=0A0A0A)](https://roamly.ronakagarwal.dev) | [GitHub](https://github.com/RonakAgarwal18/ROamly) |
 
----
+![divider](https://img.shields.io/badge/%20-C1271B?style=flat-square)
 
 <div align="center">
 
 ## Tech Stack
 
-**Languages**
+![Languages](https://img.shields.io/badge/LANGUAGES-C1271B?style=flat-square&labelColor=0A0A0A)
 
 <img src="https://skillicons.dev/icons?i=python,cpp,ts,js,html,css&theme=dark" alt="Languages"/>
 
 <sub>Python · C++ · TypeScript · JavaScript · HTML · CSS</sub>
 
-**Web and Backend**
+![Web and Backend](https://img.shields.io/badge/WEB_AND_BACKEND-C1271B?style=flat-square&labelColor=0A0A0A)
 
 <img src="https://skillicons.dev/icons?i=react,nodejs,express,nestjs,tailwind&theme=dark" alt="Web and backend"/>
 
 <sub>React · Node.js · Express · NestJS · Tailwind CSS</sub>
 
-**ML and Data**
+![ML and Data](https://img.shields.io/badge/ML_AND_DATA-C1271B?style=flat-square&labelColor=0A0A0A)
 
 <img src="https://skillicons.dev/icons?i=sklearn,tensorflow,pytorch,opencv,mysql&theme=dark" alt="ML and data"/>
 
 <sub>scikit-learn · TensorFlow · PyTorch · OpenCV · Streamlit · MySQL</sub>
 
-**Tools and Platforms**
+![Tools and Platforms](https://img.shields.io/badge/TOOLS_AND_PLATFORMS-C1271B?style=flat-square&labelColor=0A0A0A)
 
 <img src="https://skillicons.dev/icons?i=git,github,vscode,docker&theme=dark" alt="Tools and platforms"/>
 
@@ -111,7 +118,7 @@ My portfolio, with live demos and background on each project, is at **[ronakagar
 
 </div>
 
----
+![divider](https://img.shields.io/badge/%20-C1271B?style=flat-square)
 
 <div align="center">
 
@@ -129,7 +136,7 @@ For internships, collaborations, hackathons, or E-Cell and ML Club NIT Silchar, 
 
 </div>
 
----
+![divider](https://img.shields.io/badge/%20-C1271B?style=flat-square)
 
 <div align="center">
 
@@ -138,10 +145,10 @@ For internships, collaborations, hackathons, or E-Cell and ML Club NIT Silchar, 
 <table>
 <tr>
 <td>
-<img src="https://github-readme-stats.vercel.app/api?username=RonakAgarwal18&show_icons=true&theme=github_dark&hide_border=true" alt="GitHub stats"/>
+<img src="https://github-readme-stats.vercel.app/api?username=RonakAgarwal18&show_icons=true&bg_color=0A0A0A&title_color=C1271B&icon_color=C1271B&text_color=E6EDF3&border_color=C1271B&hide_border=true" alt="GitHub stats"/>
 </td>
 <td>
-<img src="https://streak-stats.demolab.com?user=RonakAgarwal18&background=0D1117&border=30363D&stroke=30363D&ring=E6EDF3&fire=C1271B&currStreakNum=E6EDF3&currStreakLabel=C9D1D9&sideNums=E6EDF3&sideLabels=8B949E&dates=8B949E&hide_border=true" alt="GitHub streak"/>
+<img src="https://streak-stats.demolab.com?user=RonakAgarwal18&background=0A0A0A&border=C1271B&stroke=C1271B&ring=C1271B&fire=C1271B&currStreakNum=E6EDF3&currStreakLabel=C9D1D9&sideNums=E6EDF3&sideLabels=8B949E&dates=8B949E&hide_border=true" alt="GitHub streak"/>
 </td>
 </tr>
 </table>
