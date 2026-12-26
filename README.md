@@ -1,28 +1,41 @@
-<div align="center">
-
-<img src="https://raw.githubusercontent.com/RonakAgarwal18/Portfolio/main/hero.jpg" width="420" alt="Johan Liebert, Monster"/>
-
-<sub><i>Monster</i> by Naoki Urasawa</sub>
+<table>
+<tr>
+<td valign="top">
 
 # Ronak Agarwal
 
-**Electrical Engineering at NIT Silchar · Builder · Exec Head, E-Cell · Marketing & PR Head, ML Club**
+**Electrical Engineering at NIT Silchar · Builder**
+
+Exec Head, E-Cell NIT Silchar · Marketing & PR Head, ML Club NIT Silchar
 
 Guwahati, Assam · Class of 2028 · CGPA 8.27
 
+I build software products, lead student teams, and study the fundamentals under both: data structures and algorithms, core computer science, backend systems, and applied machine learning.
+
 [Portfolio](https://ronakagarwal.dev) · [LinkedIn](https://www.linkedin.com/in/ronakagarwal18/) · [Codeforces](https://codeforces.com/profile/ronak2agarwal2) · [Email](mailto:ronak.agarwal.work@gmail.com)
 
-> "The only thing humans are equal in is death."
->
-> Johan Liebert, <i>Monster</i>
+<sub>"The only thing humans are equal in is death." Johan Liebert, <i>Monster</i></sub>
 
-</div>
+</td>
+<td valign="top" width="280" align="center">
+
+<img src="assets/monster-1.jpg" width="260" alt="Johan Liebert, Monster"/>
+
+<sub><i>Monster</i> by Naoki Urasawa</sub>
+
+</td>
+</tr>
+</table>
 
 ---
 
 ## About
 
-I am a third-year Electrical Engineering undergraduate at NIT Silchar, from Guwahati, Assam. I build software products, lead student teams, and study the fundamentals that sit under both: data structures and algorithms, core computer science, backend systems, and applied machine learning.
+<table>
+<tr>
+<td valign="top">
+
+I am a third-year Electrical Engineering undergraduate at NIT Silchar, from Guwahati, Assam.
 
 At E-Cell NIT Silchar, where I serve as Exec Head, I led our seven-member team to win the Advanced Track of the National Entrepreneurship Challenge 2026 at E-Cell IIT Bombay, first among more than 5,000 teams. At ML Club NIT Silchar, where I head Marketing and PR, I am helping run Neurathon 2027, our hackathon with offline finals in March 2027. I also co-head the Tecnoesis Hospitality team.
 
@@ -31,6 +44,25 @@ Right now I am in the middle of a year of daily DSA practice, which started in O
 I speak English, Hindi, Marwari, and Assamese. Away from work, I follow true crime and time-travel stories, documentaries, <i>Monster</i>, Jet Lag: The Game, cinema, and K-pop.
 
 Open to summer 2027 internships and collaborations.
+
+</td>
+<td valign="top" width="260" align="center">
+
+<img src="assets/monster-2.jpg" width="240" alt="Johan Liebert, Monster"/>
+
+<sub><i>Monster</i> by Naoki Urasawa</sub>
+
+**Snapshot**
+
+- Based in: Guwahati, Assam
+- College: NIT Silchar, Class of 2028
+- Exec Head, E-Cell NIT Silchar
+- Marketing & PR Head, ML Club
+- Speaks: English, Hindi, Marwari, Assamese
+
+</td>
+</tr>
+</table>
 
 ---
 
