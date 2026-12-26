@@ -34,7 +34,7 @@ I build software products, lead student teams, and study the fundamentals under 
 </tr>
 </table>
 
-![divider](https://img.shields.io/badge/%20-C1271B?style=flat-square)
+---
 
 ## About
 
@@ -71,7 +71,7 @@ Open to summer 2027 internships and collaborations.
 </tr>
 </table>
 
-![divider](https://img.shields.io/badge/%20-C1271B?style=flat-square)
+---
 
 ## Projects
 
@@ -84,7 +84,7 @@ My portfolio, with live demos and background on each project, is at **[ronakagar
 | **ROScan** | Multimodal agent that verifies phone insurance claims from photos | [![Live](https://img.shields.io/badge/LIVE-C1271B?style=flat-square&labelColor=0A0A0A)](https://roscan.ronakagarwal.dev) | [GitHub](https://github.com/RonakAgarwal18/ROSCAN-Multimodal-Diagnostic-Agent) |
 | **ROamly** | Full-stack AI trip planner with maps, budgets, and itinerary chat | [![Live](https://img.shields.io/badge/LIVE-C1271B?style=flat-square&labelColor=0A0A0A)](https://roamly.ronakagarwal.dev) | [GitHub](https://github.com/RonakAgarwal18/ROamly) |
 
-![divider](https://img.shields.io/badge/%20-C1271B?style=flat-square)
+---
 
 <div align="center">
 
@@ -118,7 +118,7 @@ My portfolio, with live demos and background on each project, is at **[ronakagar
 
 </div>
 
-![divider](https://img.shields.io/badge/%20-C1271B?style=flat-square)
+---
 
 <div align="center">
 
@@ -136,21 +136,12 @@ For internships, collaborations, hackathons, or E-Cell and ML Club NIT Silchar, 
 
 </div>
 
-![divider](https://img.shields.io/badge/%20-C1271B?style=flat-square)
+---
 
 <div align="center">
 
 ## GitHub Stats
 
-<table>
-<tr>
-<td>
-<img src="https://github-readme-stats.vercel.app/api?username=RonakAgarwal18&show_icons=true&bg_color=0A0A0A&title_color=C1271B&icon_color=C1271B&text_color=E6EDF3&border_color=C1271B&hide_border=true" alt="GitHub stats"/>
-</td>
-<td>
 <img src="https://streak-stats.demolab.com?user=RonakAgarwal18&background=0A0A0A&border=C1271B&stroke=C1271B&ring=C1271B&fire=C1271B&currStreakNum=E6EDF3&currStreakLabel=C9D1D9&sideNums=E6EDF3&sideLabels=8B949E&dates=8B949E&hide_border=true" alt="GitHub streak"/>
-</td>
-</tr>
-</table>
 
 </div>
