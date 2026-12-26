@@ -41,7 +41,7 @@ At E-Cell NIT Silchar, where I serve as Exec Head, I led our seven-member team t
 
 Right now I am in the middle of a year of daily DSA practice, which started in October 2026, alongside coursework and the projects below.
 
-I speak English, Hindi, Marwari, and Assamese. Away from work, I follow true crime and time-travel stories, documentaries, <i>Monster</i>, Jet Lag: The Game, cinema, and K-pop.
+I speak English, Hindi, Marwari, and Assamese.
 
 Open to summer 2027 internships and collaborations.
 
