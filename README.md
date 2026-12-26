@@ -1,6 +1,4 @@
-<table>
-<tr>
-<td valign="top">
+<img align="right" src="assets/monster-1.jpg" width="240" alt="Johan Liebert, Monster"/>
 
 # Ronak Agarwal
 
@@ -8,39 +6,29 @@
 
 Exec Head, E-Cell NIT Silchar · Marketing & PR Head, ML Club NIT Silchar
 
-![NIT Silchar EE 2028](https://img.shields.io/badge/NIT_Silchar-EE_2028-0A0A0A?style=flat-square&labelColor=C1271B)
-![NEC 2026 Winner](https://img.shields.io/badge/NEC_2026-Winner-C1271B?style=flat-square&labelColor=0A0A0A)
-![CGPA 8.27](https://img.shields.io/badge/CGPA-8.27-0A0A0A?style=flat-square&labelColor=C1271B)
-![Guwahati Assam](https://img.shields.io/badge/Guwahati-Assam-0A0A0A?style=flat-square&labelColor=C1271B)
+![NIT Silchar EE 2028](https://img.shields.io/badge/NIT_Silchar_EE_2028-C1271B?style=flat-square)
+![NEC 2026 Winner](https://img.shields.io/badge/NEC_2026_Winner-0A0A0A?style=flat-square)
+![CGPA 8.27](https://img.shields.io/badge/CGPA_8.27-C1271B?style=flat-square)
+![Guwahati](https://img.shields.io/badge/Guwahati-0A0A0A?style=flat-square)
 
-![E-Cell Exec Head](https://img.shields.io/badge/E--Cell-Exec_Head-C1271B?style=flat-square&labelColor=0A0A0A)
-![ML Club Marketing and PR Head](https://img.shields.io/badge/ML_Club-Marketing_%26_PR_Head-C1271B?style=flat-square&labelColor=0A0A0A)
+![E-Cell Exec Head](https://img.shields.io/badge/E--Cell_Exec_Head-0A0A0A?style=flat-square)
+![ML Club PR Head](https://img.shields.io/badge/ML_Club_PR_Head-C1271B?style=flat-square)
 
 I build software products, lead student teams, and study the fundamentals under both: data structures and algorithms, core computer science, backend systems, and applied machine learning.
 
 [Portfolio](https://ronakagarwal.dev) · [LinkedIn](https://www.linkedin.com/in/ronakagarwal18/) · [Codeforces](https://codeforces.com/profile/ronak2agarwal2) · [Email](mailto:ronak.agarwal.work@gmail.com)
 
 > "The only thing humans are equal in is death."
-> Johan Liebert, <i>Monster</i>
+> Johan Liebert, <i>Monster</i> by Naoki Urasawa
 
-</td>
-<td valign="top" width="280" align="center">
-
-<img src="assets/monster-1.jpg" width="260" alt="Johan Liebert, Monster"/>
-
-<sub><i>Monster</i> by Naoki Urasawa</sub>
-
-</td>
-</tr>
-</table>
+<br clear="right"/>
 
 ---
 
+
 ## About
 
-<table>
-<tr>
-<td valign="top">
+<img align="right" src="assets/monster-2.jpg" width="220" alt="Johan Liebert, Monster"/>
 
 I am a third-year Electrical Engineering undergraduate at NIT Silchar, from Guwahati, Assam.
 
@@ -52,13 +40,6 @@ I speak English, Hindi, Marwari, and Assamese.
 
 Open to summer 2027 internships and collaborations.
 
-</td>
-<td valign="top" width="260" align="center">
-
-<img src="assets/monster-2.jpg" width="240" alt="Johan Liebert, Monster"/>
-
-<sub><i>Monster</i> by Naoki Urasawa</sub>
-
 **Snapshot**
 
 - Based in: Guwahati, Assam
@@ -67,9 +48,9 @@ Open to summer 2027 internships and collaborations.
 - Marketing & PR Head, ML Club
 - Speaks: English, Hindi, Marwari, Assamese
 
-</td>
-</tr>
-</table>
+<sub><i>Monster</i> by Naoki Urasawa</sub>
+
+<br clear="right"/>
 
 ---
 
@@ -79,10 +60,10 @@ My portfolio, with live demos and background on each project, is at **[ronakagar
 
 | Project | What it is | Live | Code |
 | --- | --- | --- | --- |
-| **ROast** | AI paper-trading league that scores AI stock picks against real market outcomes | [![Live](https://img.shields.io/badge/LIVE-C1271B?style=flat-square&labelColor=0A0A0A)](https://roast.ronakagarwal.dev) | [GitHub](https://github.com/RonakAgarwal18/ROast) |
-| **ROSense** | Hinglish support-message triage with an ML classifier and risk engine | [![Live](https://img.shields.io/badge/LIVE-C1271B?style=flat-square&labelColor=0A0A0A)](https://rosense.ronakagarwal.dev) | [GitHub](https://github.com/RonakAgarwal18/rosense) |
-| **ROScan** | Multimodal agent that verifies phone insurance claims from photos | [![Live](https://img.shields.io/badge/LIVE-C1271B?style=flat-square&labelColor=0A0A0A)](https://roscan.ronakagarwal.dev) | [GitHub](https://github.com/RonakAgarwal18/ROSCAN-Multimodal-Diagnostic-Agent) |
-| **ROamly** | Full-stack AI trip planner with maps, budgets, and itinerary chat | [![Live](https://img.shields.io/badge/LIVE-C1271B?style=flat-square&labelColor=0A0A0A)](https://roamly.ronakagarwal.dev) | [GitHub](https://github.com/RonakAgarwal18/ROamly) |
+| **ROast** | AI paper-trading league that scores AI stock picks against real market outcomes | [![Live](https://img.shields.io/badge/LIVE-C1271B?style=flat-square)](https://roast.ronakagarwal.dev) | [GitHub](https://github.com/RonakAgarwal18/ROast) |
+| **ROSense** | Hinglish support-message triage with an ML classifier and risk engine | [![Live](https://img.shields.io/badge/LIVE-C1271B?style=flat-square)](https://rosense.ronakagarwal.dev) | [GitHub](https://github.com/RonakAgarwal18/rosense) |
+| **ROScan** | Multimodal agent that verifies phone insurance claims from photos | [![Live](https://img.shields.io/badge/LIVE-C1271B?style=flat-square)](https://roscan.ronakagarwal.dev) | [GitHub](https://github.com/RonakAgarwal18/ROSCAN-Multimodal-Diagnostic-Agent) |
+| **ROamly** | Full-stack AI trip planner with maps, budgets, and itinerary chat | [![Live](https://img.shields.io/badge/LIVE-C1271B?style=flat-square)](https://roamly.ronakagarwal.dev) | [GitHub](https://github.com/RonakAgarwal18/ROamly) |
 
 ---
 
@@ -90,25 +71,25 @@ My portfolio, with live demos and background on each project, is at **[ronakagar
 
 ## Tech Stack
 
-![Languages](https://img.shields.io/badge/LANGUAGES-C1271B?style=flat-square&labelColor=0A0A0A)
+![Languages](https://img.shields.io/badge/LANGUAGES-C1271B?style=flat-square)
 
 <img src="https://skillicons.dev/icons?i=python,cpp,ts,js,html,css&theme=dark" alt="Languages"/>
 
 <sub>Python · C++ · TypeScript · JavaScript · HTML · CSS</sub>
 
-![Web and Backend](https://img.shields.io/badge/WEB_AND_BACKEND-C1271B?style=flat-square&labelColor=0A0A0A)
+![Web and Backend](https://img.shields.io/badge/WEB_AND_BACKEND-C1271B?style=flat-square)
 
 <img src="https://skillicons.dev/icons?i=react,nodejs,express,nestjs,tailwind&theme=dark" alt="Web and backend"/>
 
 <sub>React · Node.js · Express · NestJS · Tailwind CSS</sub>
 
-![ML and Data](https://img.shields.io/badge/ML_AND_DATA-C1271B?style=flat-square&labelColor=0A0A0A)
+![ML and Data](https://img.shields.io/badge/ML_AND_DATA-C1271B?style=flat-square)
 
 <img src="https://skillicons.dev/icons?i=sklearn,tensorflow,pytorch,opencv,mysql&theme=dark" alt="ML and data"/>
 
 <sub>scikit-learn · TensorFlow · PyTorch · OpenCV · Streamlit · MySQL</sub>
 
-![Tools and Platforms](https://img.shields.io/badge/TOOLS_AND_PLATFORMS-C1271B?style=flat-square&labelColor=0A0A0A)
+![Tools and Platforms](https://img.shields.io/badge/TOOLS_AND_PLATFORMS-C1271B?style=flat-square)
 
 <img src="https://skillicons.dev/icons?i=git,github,vscode,docker&theme=dark" alt="Tools and platforms"/>
 
