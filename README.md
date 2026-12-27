@@ -1,25 +1,18 @@
-<img align="right" src="assets/monster-1.jpg" width="240" alt="Johan Liebert, Monster"/>
+<img align="right" src="assets/monster-1.jpg" width="185" alt="Johan Liebert, Monster"/>
 
 # Ronak Agarwal
 
-**Electrical Engineering at NIT Silchar · Builder**
+**Software and AI builder · NIT Silchar EE 2028**
 
-Exec Head, E-Cell NIT Silchar · Marketing & PR Head, ML Club NIT Silchar
+Exec Head, E-Cell · Marketing & PR Head, ML Club
 
-![NIT Silchar EE 2028](https://img.shields.io/badge/NIT_Silchar_EE_2028-C1271B?style=flat-square)
-![NEC 2026 Winner](https://img.shields.io/badge/NEC_2026_Winner-0A0A0A?style=flat-square)
-![CGPA 8.27](https://img.shields.io/badge/CGPA_8.27-C1271B?style=flat-square)
-![Guwahati](https://img.shields.io/badge/Guwahati-0A0A0A?style=flat-square)
-
-![E-Cell Exec Head](https://img.shields.io/badge/E--Cell_Exec_Head-0A0A0A?style=flat-square)
-![ML Club PR Head](https://img.shields.io/badge/ML_Club_PR_Head-C1271B?style=flat-square)
+![NEC 2026 Winner](https://img.shields.io/badge/NEC_2026_Winner-C1271B?style=flat-square) ![CGPA 8.27](https://img.shields.io/badge/CGPA_8.27-0A0A0A?style=flat-square) ![Guwahati](https://img.shields.io/badge/Guwahati-C1271B?style=flat-square)
 
 I build software products, lead student teams, and study the fundamentals under both: data structures and algorithms, core computer science, backend systems, and applied machine learning.
 
 [Portfolio](https://ronakagarwal.dev) · [LinkedIn](https://www.linkedin.com/in/ronakagarwal18/) · [Codeforces](https://codeforces.com/profile/ronak2agarwal2) · [Email](mailto:ronak.agarwal.work@gmail.com)
 
-> "The only thing humans are equal in is death."
-> Johan Liebert, <i>Monster</i> by Naoki Urasawa
+> "The only thing humans are equal in is death." — Johan Liebert, <i>Monster</i>
 
 <br clear="right"/>
 
@@ -61,9 +54,10 @@ My portfolio, with live demos and background on each project, is at **[ronakagar
 | Project | What it is | Live | Code |
 | --- | --- | --- | --- |
 | **ROast** | AI paper-trading league that scores AI stock picks against real market outcomes | [![Live](https://img.shields.io/badge/LIVE-C1271B?style=flat-square)](https://roast.ronakagarwal.dev) | [GitHub](https://github.com/RonakAgarwal18/ROast) |
-| **ROSense** | Hinglish support-message triage with an ML classifier and risk engine | [![Live](https://img.shields.io/badge/LIVE-C1271B?style=flat-square)](https://rosense.ronakagarwal.dev) | [GitHub](https://github.com/RonakAgarwal18/rosense) |
-| **ROScan** | Multimodal agent that verifies phone insurance claims from photos | [![Live](https://img.shields.io/badge/LIVE-C1271B?style=flat-square)](https://roscan.ronakagarwal.dev) | [GitHub](https://github.com/RonakAgarwal18/ROSCAN-Multimodal-Diagnostic-Agent) |
+| **RODream** | Voice-first dream journal that turns dreams into manhwa-style comics | [![Live](https://img.shields.io/badge/LIVE-C1271B?style=flat-square)](https://rodream.ronakagarwal.dev) | — |
 | **ROamly** | Full-stack AI trip planner with maps, budgets, and itinerary chat | [![Live](https://img.shields.io/badge/LIVE-C1271B?style=flat-square)](https://roamly.ronakagarwal.dev) | [GitHub](https://github.com/RonakAgarwal18/ROamly) |
+| **ROScan** | Multimodal agent that verifies phone insurance claims from photos | [![Live](https://img.shields.io/badge/LIVE-C1271B?style=flat-square)](https://roscan.ronakagarwal.dev) | [GitHub](https://github.com/RonakAgarwal18/ROSCAN-Multimodal-Diagnostic-Agent) |
+| **ROSense** | Hinglish support-message triage with an ML classifier and risk engine | [![Live](https://img.shields.io/badge/LIVE-C1271B?style=flat-square)](https://rosense.ronakagarwal.dev) | [GitHub](https://github.com/RonakAgarwal18/rosense) |
 
 ---
 
